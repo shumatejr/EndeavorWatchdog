@@ -1,0 +1,4 @@
+numpy
+watchdog
+pystray
+Pillow
